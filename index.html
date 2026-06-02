@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Residential & Commercial Cleaning | Crystal Clean Services</title>
+    <meta name="description" content="Reliable residential and commercial cleaning services with flexible scheduling and transparent pricing. Fully insured and bonded.">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        @keyframes subtle-shine {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        .animate-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        .animate-shine::after {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transform: translateX(-100%);
+            animation: subtle-shine 3s infinite ease-in-out;
+        }
+        /* Tab reveal transition */
+        .gallery-img {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-white font-sans text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <header id="main-header" class="sticky top-0 z-50 border-b border-slate-100 bg-white/90 backdrop-blur-md transition-all duration-300">
+        <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+            <div class="flex items-center space-x-2 group cursor-pointer">
+                <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-600 text-white font-bold text-xl transition-transform group-hover:rotate-6">C</div>
+                <span class="text-xl font-bold tracking-tight text-slate-900">
+                    Crystal<span class="text-emerald-600 transition-colors group-hover:text-emerald-700">Clean</span>
+                </span>
+            </div>
+
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-semibold text-slate-600">
+                <a href="#services" class="relative py-1 hover:text-slate-900 transition dynamic-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-emerald-600 after:transition-all hover:after:w-full">Services</a>
+                <a href="#why-choose-us" class="relative py-1 hover:text-slate-900 transition dynamic-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-emerald-600 after:transition-all hover:after:w-full">Why Choose Us</a>
+                <a href="#reviews" class="relative py-1 hover:text-slate-900 transition dynamic-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-emerald-600 after:transition-all hover:after:w-full">Reviews</a>
+                <a href="#pricing" class="relative py-1 hover:text-slate-900 transition dynamic-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-emerald-600 after:transition-all hover:after:w-full">Pricing</a>
+                <a href="#contact" class="relative py-1 hover:text-slate-900 transition dynamic-underline after:absolute after:bottom-0 after:left-0 after:h-[2px] after:w-0 after:bg-emerald-600 after:transition-all hover:after:w-full">Contact</a>
+            </nav>
+
+            <div class="hidden md:flex items-center space-x-5">
+                <a href="tel:18005550199" class="group flex items-center text-sm font-bold text-slate-900 hover:text-emerald-600 transition">
+                    <i data-lucide="phone" class="mr-2 h-4 w-4 text-emerald-600 group-hover:animate-bounce"></i>
+                    (800) 555-0199
+                </a>
+                <a href="#contact" class="animate-shine rounded-md bg-emerald-600 px-5 py-2.5 text-sm font-bold text-white shadow-md hover:bg-emerald-700 hover:scale-[1.02] active:scale-[0.98] transition-all duration-200">
+                    Get Free Quote
+                </a>
+            </div>
+
+            <button id="menu-btn" class="rounded-md p-2 text-slate-600 md:hidden hover:bg-slate-50 transition" aria-label="Toggle Menu">
+                <i data-lucide="menu" id="menu-icon" class="h-6 w-6"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden border-b border-slate-200 bg-white px-4 py-6 md:hidden space-y-4 shadow-xl animate-fadeIn">
+            <a href="#services" class="mobile-link block py-2 text-base font-medium text-slate-700 hover:text-emerald-600">Services</a>
+            <a href="#why-choose-us" class="mobile-link block py-2 text-base font-medium text-slate-700 hover:text-emerald-600">Why Choose Us</a>
+            <a href="#reviews" class="mobile-link block py-2 text-base font-medium text-slate-700 hover:text-emerald-600">Reviews</a>
+            <a href="#pricing" class="mobile-link block py-2 text-base font-medium text-slate-700 hover:text-emerald-600">Pricing</a>
+            <a href="#contact" class="mobile-link block py-2 text-base font-medium text-slate-700 hover:text-emerald-600">Contact</a>
+            <div class="pt-4 border-t border-slate-100 flex flex-col gap-3">
+                <a href="tel:18005550199" class="flex items-center justify-center rounded-md border border-slate-300 py-3 text-sm font-semibold text-slate-700">
+                    <i data-lucide="phone" class="mr-2 h-4 w-4 text-emerald-600"></i> Call Now
+                </a>
+                <a href="#contact" class="mobile-link block w-full text-center rounded-md bg-emerald-600 py-3 text-sm font-semibold text-white">Get Free Quote</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-slate-50 py-20 lg:py-28 overflow-hidden">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+            <div class="space-y-6 lg:col-span-6 text-center lg:text-left">
+                <span class="inline-flex items-center rounded-full bg-emerald-100/80 px-3 py-1 text-xs font-bold text-emerald-800 uppercase tracking-wider">
+                    ✨ Premium Local Cleaners
+                </span>
+                <h1 class="text-4xl font-black tracking-tight text-slate-900 sm:text-5xl lg:text-6xl leading-tight">
+                    Professional Cleaning Services <span class="text-emerald-600 underline decoration-slate-200 decoration-wavy">You Can Trust</span>
+                </h1>
+                <p class="mx-auto lg:mx-0 max-w-xl text-lg text-slate-600 leading-relaxed">
+                    Reliable residential and commercial cleaning with flexible scheduling and transparent flat pricing. Licensed, bonded, and 100% insured.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-4 pt-4">
+                    <a href="#contact" class="animate-shine rounded-md bg-emerald-600 px-8 py-4 text-base font-bold text-white shadow-lg hover:bg-emerald-700 hover:translate-y-[-2px] transition-all">
+                        Get Free Quote
+                    </a>
+                    <a href="tel:18005550199" class="inline-flex items-center justify-center rounded-md bg-white border-2 border-slate-200 px-8 py-4 text-base font-bold text-slate-700 hover:bg-slate-50 hover:border-slate-300 transition">
+                        <i data-lucide="phone" class="mr-2 h-5 w-5 text-slate-400"></i>
+                        Call Now
+                    </a>
+                </div>
+            </div>
+            
+            <div class="mt-12 lg:mt-0 lg:col-span-6 relative">
+                <div class="absolute -top-4 -left-4 w-72 h-72 bg-emerald-100 rounded-2xl -z-10 transition-transform hover:scale-105 duration-500"></div>
+                <div class="overflow-hidden rounded-xl shadow-2xl border-4 border-white transform transition duration-500 hover:scale-[1.01]">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="Professional cleaning team at work" class="w-full h-[450px] object-cover object-center">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-slate-200 bg-white py-8 shadow-sm">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 gap-y-8 sm:grid-cols-4 text-center">
+                <div class="flex flex-col items-center justify-center space-y-2 group">
+                    <div class="p-3 bg-emerald-50 rounded-full group-hover:bg-emerald-100 transition duration-300">
+                        <i data-lucide="shield-check" class="h-6 w-6 text-emerald-600"></i>
+                    </div>
+                    <span class="text-sm font-bold text-slate-900 tracking-wide">Fully Insured & Bonded</span>
+                </div>
+                <div class="flex flex-col items-center justify-center space-y-2 group">
+                    <div class="p-3 bg-emerald-50 rounded-full group-hover:bg-emerald-100 transition duration-300">
+                        <i data-lucide="user-check" class="h-6 w-6 text-emerald-600"></i>
+                    </div>
+                    <span class="text-sm font-bold text-slate-900 tracking-wide">Background Checked Staff</span>
+                </div>
+                <div class="flex flex-col items-center justify-center space-y-2 group">
+                    <div class="p-3 bg-emerald-50 rounded-full group-hover:bg-emerald-100 transition duration-300">
+                        <i data-lucide="leaf" class="h-6 w-6 text-emerald-600"></i>
+                    </div>
+                    <span class="text-sm font-bold text-slate-900 tracking-wide">Eco-Friendly Products</span>
+                </div>
+                <div class="flex flex-col items-center justify-center space-y-2 group">
+                    <div class="p-3 bg-emerald-50 rounded-full group-hover:bg-emerald-100 transition duration-300">
+                        <i data-lucide="award" class="h-6 w-6 text-emerald-600"></i>
+                    </div>
+                    <span class="text-sm font-bold text-slate-900 tracking-wide">Satisfaction Guaranteed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Our Professional Cleaning Solutions</h2>
+                <p class="text-lg text-slate-600">Meticulous cleaning tailored explicitly for premium homes, commercial operations, and busy landlords.</p>
+            </div>
+
+            <div class="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-all duration-300 hover:shadow-xl hover:border-emerald-200 hover:-translate-y-1">
+                    <div class="overflow-hidden h-48 relative">
+                        <img src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=400&q=80" alt="Residential Cleaning" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="flex flex-1 flex-col p-6 space-y-2">
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-600 transition">Residential Cleaning</h3>
+                        <p class="text-sm text-slate-600 flex-1">Routine cleaning programs (weekly, bi-weekly, monthly) to preserve pristine living conditions.</p>
+                    </div>
+                </div>
+                <div class="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-all duration-300 hover:shadow-xl hover:border-emerald-200 hover:-translate-y-1">
+                    <div class="overflow-hidden h-48 relative">
+                        <img src="https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?auto=format&fit=crop&w=400&q=80" alt="Commercial Cleaning" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="flex flex-1 flex-col p-6 space-y-2">
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-600 transition">Commercial Cleaning</h3>
+                        <p class="text-sm text-slate-600 flex-1">Executive office scrubbing, retail suites, and medical facilities scheduled after operating hours.</p>
+                    </div>
+                </div>
+                <div class="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-all duration-300 hover:shadow-xl hover:border-emerald-200 hover:-translate-y-1">
+                    <div class="overflow-hidden h-48 relative">
+                        <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=400&q=80" alt="Deep Cleaning" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="flex flex-1 flex-col p-6 space-y-2">
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-600 transition">Deep Cleaning</h3>
+                        <p class="text-sm text-slate-600 flex-1">A detailed, comprehensive scrub addressing baseboards, heavy buildup, vents, and appliances.</p>
+                    </div>
+                </div>
+                <div class="group flex flex-col overflow-hidden rounded-xl border border-slate-200 bg-white transition-all duration-300 hover:shadow-xl hover:border-emerald-200 hover:-translate-y-1">
+                    <div class="overflow-hidden h-48 relative">
+                        <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=400&q=80" alt="Move-In/Move-Out" class="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105">
+                    </div>
+                    <div class="flex flex-1 flex-col p-6 space-y-2">
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-emerald-600 transition">Move-In/Move-Out</h3>
+                        <p class="text-sm text-slate-600 flex-1">Rigorous cleanings engineered to pass strict real estate turnovers or secure security deposits.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="why-choose-us" class="py-24 bg-slate-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+                <div class="lg:col-span-5 space-y-6 text-center lg:text-left">
+                    <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">What Separates Us From Independent Cleaners</h2>
+                    <p class="text-lg text-slate-600">We offer corporate-level guarantees, background-screened field specialists, and an organized scheduling department.</p>
+                    <div class="pt-2">
+                        <a href="#contact" class="inline-flex items-center font-bold text-emerald-600 hover:text-emerald-700 transition group">
+                            Request structural checklist <i data-lucide="arrow-right" class="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="mt-12 lg:mt-0 lg:col-span-7 grid gap-6 sm:grid-cols-2">
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 transition duration-300 hover:border-emerald-500 shadow-sm space-y-2">
+                        <div class="flex items-center space-x-3">
+                            <div class="bg-emerald-50 p-2 rounded-lg"><i data-lucide="check-circle-2" class="h-5 w-5 text-emerald-600"></i></div>
+                            <h3 class="font-bold text-slate-900">Vetted Professionals</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">Full identity checks and comprehensive field training before entering your private property.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 transition duration-300 hover:border-emerald-500 shadow-sm space-y-2">
+                        <div class="flex items-center space-x-3">
+                            <div class="bg-emerald-50 p-2 rounded-lg"><i data-lucide="check-circle-2" class="h-5 w-5 text-emerald-600"></i></div>
+                            <h3 class="font-bold text-slate-900">Adaptive Logistics</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">Easy rescheduling, daytime windows, and weekend appointments for high-traffic assets.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 transition duration-300 hover:border-emerald-500 shadow-sm space-y-2">
+                        <div class="flex items-center space-x-3">
+                            <div class="bg-emerald-50 p-2 rounded-lg"><i data-lucide="check-circle-2" class="h-5 w-5 text-emerald-600"></i></div>
+                            <h3 class="font-bold text-slate-900">Zero Hidden Surcharges</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">Itemized structural estimates provided upfront. You only pay for active services rendered.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 transition duration-300 hover:border-emerald-500 shadow-sm space-y-2">
+                        <div class="flex items-center space-x-3">
+                            <div class="bg-emerald-50 p-2 rounded-lg"><i data-lucide="check-circle-2" class="h-5 w-5 text-emerald-600"></i></div>
+                            <h3 class="font-bold text-slate-900">Reliability Guarantee</h3>
+                        </div>
+                        <p class="text-sm text-slate-600 leading-relaxed">If any detailed spot fails to match your criteria, we return and clean it within 24 hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Uncompromising Quality Transformations</h2>
+                <p class="text-lg text-slate-600">Real, unedited project captures from recent properties serviced across the region.</p>
+                
+                <div class="inline-flex rounded-lg bg-slate-100 p-1 mt-6">
+                    <button id="tab-kitchen" class="rounded-md bg-white px-4 py-2 text-sm font-bold text-slate-900 shadow-sm transition">Kitchen Area</button>
+                    <button id="tab-living" class="rounded-md px-4 py-2 text-sm font-semibold text-slate-600 hover:text-slate-900 transition">Living Complex</button>
+                </div>
+            </div>
+
+            <div class="mt-12 max-w-4xl mx-auto border-4 border-slate-100 rounded-2xl overflow-hidden shadow-lg bg-slate-50 p-2">
+                <div class="grid grid-cols-2 gap-2 relative">
+                    <div class="relative">
+                        <img id="img-before" src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80" alt="Before Cleaning" class="gallery-img h-80 sm:h-96 w-full object-cover grayscale brightness-75">
+                        <span class="absolute top-4 left-4 bg-slate-900/90 text-white text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-md">Before</span>
+                    </div>
+                    <div class="relative">
+                        <img id="img-after" src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80" alt="After Cleaning" class="gallery-img h-80 sm:h-96 w-full object-cover">
+                        <span class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-md">After Clean</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-24 bg-slate-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Verified Customer Reviews</h2>
+                <p class="text-lg text-slate-600">See why local property managers and homeowners maintain long-term corporate contracts with us.</p>
+            </div>
+
+            <div class="mt-16 grid gap-8 md:grid-cols-3">
+                <div class="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-8 shadow-sm transition hover:shadow-md">
+                    <div class="space-y-4">
+                        <div class="flex space-x-1 text-emerald-500">
+                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                        </div>
+                        <p class="text-slate-600 italic leading-relaxed">"Crystal Clean has been handling our residential space for over six months now. Their attention to detail in high-use areas like kitchens and bathrooms is exceptional."</p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <div>
+                            <p class="font-bold text-slate-900">Sarah M.</p>
+                            <p class="text-xs text-slate-500">Homeowner</p>
+                        </div>
+                        <span class="text-xs bg-slate-100 px-2 py-1 rounded text-slate-500 font-medium">Verified</span>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-8 shadow-sm transition hover:shadow-md">
+                    <div class="space-y-4">
+                        <div class="flex space-x-1 text-emerald-500">
+                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                        </div>
+                        <p class="text-slate-600 italic leading-relaxed">"Managing a 4,000 sq ft regional office demands rigorous cleanings. This team delivers absolute premium service after hours without disrupting operations."</p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <div>
+                            <p class="font-bold text-slate-900">David T.</p>
+                            <p class="text-xs text-slate-500">Property Manager</p>
+                        </div>
+                        <span class="text-xs bg-slate-100 px-2 py-1 rounded text-slate-500 font-medium">Verified</span>
+                    </div>
+                </div>
+                <div class="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-8 shadow-sm transition hover:shadow-md">
+                    <div class="space-y-4">
+                        <div class="flex space-x-1 text-emerald-500">
+                            <i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i><i data-lucide="star" class="h-4 w-4 fill-current"></i>
+                        </div>
+                        <p class="text-slate-600 italic leading-relaxed">"Booked their move-out package. The apartment looked better than my move-in baseline. The asset manager cleared my security deposit instantly."</p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <div>
+                            <p class="font-bold text-slate-900">Elena R.</p>
+                            <p class="text-xs text-slate-500">Tenant</p>
+                        </div>
+                        <span class="text-xs bg-slate-100 px-2 py-1 rounded text-slate-500 font-medium">Verified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-24 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-4">
+                <h2 class="text-3xl font-black tracking-tight text-slate-900 sm:text-4xl">Transparent Flat Pricing Structures</h2>
+                <p class="text-lg text-slate-600">Select an optimized flat rate structured entirely around predictable, actionable scopes of work.</p>
+            </div>
+
+            <div class="mt-16 grid gap-8 lg:grid-cols-3 items-stretch">
+                <div class="flex flex-col border border-slate-200 rounded-2xl p-8 bg-white justify-between shadow-sm transition-all hover:shadow-md hover:border-slate-300">
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900">Basic Maintenance</h3>
+                            <p class="text-xs text-slate-500 mt-1">Recommended for weekly recurring visits</p>
+                        </div>
+                        <div class="flex items-baseline text-slate-900">
+                            <span class="text-2xl font-bold">$</span>
+                            <span class="text-5xl font-black tracking-tight">120</span>
+                            <span class="ml-1 text-sm font-semibold text-slate-500">/ visit</span>
+                        </div>
+                        <ul class="space-y-4 text-sm text-slate-600 border-t border-slate-100 pt-6">
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> High-traffic vacuuming & mopping</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Dusting all reachable flat surfaces</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Primary bathroom sanitization</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="mt-8 block w-full rounded-md border border-slate-300 py-3 text-center text-sm font-bold text-slate-700 hover:bg-slate-50 transition">Get Started</a>
+                </div>
+
+                <div class="flex flex-col border-2 border-emerald-600 rounded-2xl p-8 bg-white justify-between shadow-xl relative scale-[1.03] lg:scale-105 z-10">
+                    <span class="absolute top-0 -translate-y-1/2 left-1/2 -translate-x-1/2 rounded-full bg-slate-900 px-4 py-1 text-xs font-bold text-white uppercase tracking-widest">Most Popular Choice</span>
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900">Standard Refresh</h3>
+                            <p class="text-xs text-emerald-600 font-bold mt-1">Best for common bi-weekly plans</p>
+                        </div>
+                        <div class="flex items-baseline text-slate-900">
+                            <span class="text-2xl font-bold">$</span>
+                            <span class="text-5xl font-black tracking-tight">175</span>
+                            <span class="ml-1 text-sm font-semibold text-slate-500">/ visit</span>
+                        </div>
+                        <ul class="space-y-4 text-sm text-slate-600 border-t border-slate-100 pt-6">
+                            <li class="flex items-center font-semibold text-slate-900"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Everything in Basic Package</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Detailed appliance exterior sanitization</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Wet-wipe baseboards & moldings</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Trash extraction & liner replacement</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="animate-shine mt-8 block w-full rounded-md bg-emerald-600 py-3 text-center text-sm font-bold text-white shadow hover:bg-emerald-700 transition">Book Standard Plan</a>
+                </div>
+
+                <div class="flex flex-col border border-slate-200 rounded-2xl p-8 bg-white justify-between shadow-sm transition-all hover:shadow-md hover:border-slate-300">
+                    <div class="space-y-6">
+                        <div>
+                            <h3 class="text-lg font-bold text-slate-900">Premium Deep Clean</h3>
+                            <p class="text-xs text-slate-500 mt-1">Comprehensive restoration cleaning</p>
+                        </div>
+                        <div class="flex items-baseline text-slate-900">
+                            <span class="text-2xl font-bold">$</span>
+                            <span class="text-5xl font-black tracking-tight">290</span>
+                            <span class="ml-1 text-sm font-semibold text-slate-500">/ visit</span>
+                        </div>
+                        <ul class="space-y-4 text-sm text-slate-600 border-t border-slate-100 pt-6">
+                            <li class="flex items-center font-semibold text-slate-900"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Everything in Standard Package</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Internal oven & commercial deep wash</li>
+                            <li class="flex items-center"><i data-lucide="check-circle-2" class="h-4 w-4 text-emerald-600 mr-2 flex-shrink-0"></i> Clean interior window frames & glass</li>
+                        </ul>
+                    </div>
+                    <a href="#contact" class="mt-8 block w-full rounded-md border border-slate-300 py-3 text-center text-sm font-bold text-slate-700 hover:bg-slate-50 transition">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-slate-900 text-white relative scroll-mt-12">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-16 items-center">
+                
+                <div class="lg:col-span-5 space-y-6 text-center lg:text-left">
+                    <h2 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Lock In Your Personalized Estimate</h2>
+                    <p class="text-slate-400 text-base leading-relaxed">
+                        Submit your spatial layout properties below. Our regional operations team structuralizes response quotes in under two operational business hours.
+                    </p>
+                    
+                    <div class="space-y-4 pt-4 text-sm text-slate-300 inline-block text-left mx-auto lg:mx-0">
+                        <div class="flex items-center space-x-3">
+                            <i data-lucide="phone" class="h-5 w-5 text-emerald-400"></i>
+                            <span>Direct Inquiries: <a href="tel:18005550199" class="text-white font-bold underline hover:text-emerald-400">(800) 555-0199</a></span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i data-lucide="mail" class="h-5 w-5 text-emerald-400"></i>
+                            <span>operations@crystalcleanservices.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 lg:mt-0 lg:col-span-7 bg-white text-slate-900 rounded-2xl p-6 sm:p-10 shadow-2xl relative">
+                    <form id="quote-form" class="space-y-5">
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <div>
+                                <label for="name" class="block text-xs font-bold uppercase tracking-widest text-slate-600 mb-1.5">Full Name</label>
+                                <input type="text" id="name" required class="w-full rounded-md border border-slate-300 px-4 py-2.5 text-sm transition-colors focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/2">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-xs font-bold uppercase tracking-widest text-slate-600 mb-1.5">Email Address</label>
+                                <input type="email" id="email" required class="w-full rounded-md border border-slate-300 px-4 py-2.5 text-sm transition-colors focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/2">
+                            </div>
+                        </div>
+
+                        <div class="grid gap-4 sm:grid-cols-2">
+                            <div>
+                                <label for="phone" class="block text-xs font-bold uppercase tracking-widest text-slate-600 mb-1.5">Phone Number</label>
+                                <input type="tel" id="phone" required class="w-full rounded-md border border-slate-300 px-4 py-2.5 text-sm transition-colors focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/2">
+                            </div>
+                            <div>
+                                <label for="service" class="block text-xs font-bold uppercase tracking-widest text-slate-600 mb-1.5">Service Tier Selection</label>
+                                <select id="service" class="w-full rounded-md border border-slate-300 bg-white px-4 py-2.5 text-sm transition-colors focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/2">
+                                    <option>Residential Cleaning</option>
+                                    <option>Commercial Cleaning</option>
+                                    <option>Deep Cleaning</option>
+                                    <option>Move-In/Move-Out Cleaning</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-xs font-bold uppercase tracking-widest text-slate-600 mb-1.5">Property Scope & Square Footage Details</label>
+                            <textarea id="message" rows="3" placeholder="e.g. 3-bedroom apartment, deep clean requested before Friday..." class="w-full rounded-md border border-slate-300 px-4 py-2.5 text-sm transition-colors focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-600/2"></textarea>
+                        </div>
+
+                        <button type="submit" class="animate-shine w-full rounded-md bg-emerald-600 py-4 text-sm font-bold text-white shadow-lg hover:bg-emerald-700 transition transform active:scale-[0.99]">
+                            Request Absolute Flat Estimate
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-900 text-sm">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            <div class="space-y-3">
+                <span class="text-white font-bold text-lg tracking-tight">CrystalClean</span>
+                <p class="text-xs leading-relaxed">Premium asset sanitization specialists structured for demanding, modern spaces.</p>
+            </div>
+            <div class="space-y-2">
+                <h4 class="text-white font-bold text-xs uppercase tracking-wider">Contact Details</h4>
+                <p class="text-xs">Direct Support: (800) 555-0199</p>
+                <p class="text-xs">Inquiries: operations@crystalcleanservices.com</p>
+            </div>
+            <div class="space-y-2">
+                <h4 class="text-white font-bold text-xs uppercase tracking-wider">Service Coverage Area</h4>
+                <ul class="text-xs space-y-1">
+                    <li>• Metro Office Districts</li>
+                    <li>• Neighboring Suburban Enclaves</li>
+                </ul>
+            </div>
+            <div class="space-y-2">
+                <h4 class="text-white font-bold text-xs uppercase tracking-wider">Hours & Credentials</h4>
+                <p class="text-xs">Mon - Sat: 7:00 AM - 6:00 PM</p>
+                <p class="text-xs text-emerald-500 font-semibold">Licensed, Bonded, and Insured</p>
+            </div>
+        </div>
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-12 pt-6 border-t border-slate-900 text-center text-xs text-slate-600 flex flex-col sm:flex-row justify-between gap-4">
+            <p>© 2026 Crystal Clean Services Inc. All rights reserved.</p>
+            <div class="flex justify-center space-x-4">
+                <a href="#" class="hover:underline">Privacy Policy</a>
+                <a href="#" class="hover:underline">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Sticky Navigation Scroll Effect
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-lg', 'bg-white/100', 'py-2');
+                header.classList.remove('bg-white/95', 'py-4');
+            } else {
+                header.classList.remove('shadow-lg', 'bg-white/100', 'py-2');
+                header.classList.add('bg-white/95', 'py-4');
+            }
+        });
+
+        // 2. Mobile Nav Drawer Toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const isHidden = mobileMenu.classList.contains('hidden');
+            menuIcon.setAttribute('data-lucide', isHidden ? 'menu' : 'x');
+            lucide.createIcons();
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.setAttribute('data-lucide', 'menu');
+                lucide.createIcons();
+            });
+        });
+
+        // 3. Animated Before & After Interactive Gallery Tab Control
+        const tabKitchen = document.getElementById('tab-kitchen');
+        const tabLiving = document.getElementById('tab-living');
+        const imgBefore = document.getElementById('img-before');
+        const imgAfter = document.getElementById('img-after');
+
+        const images = {
+            kitchen: 'https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=600&q=80',
+            living: 'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=600&q=80'
+        };
+
+        function setTab(activeTab, inactiveTab, type) {
+            // Style changes
+            activeTab.className = "rounded-md bg-white px-4 py-2 text-sm font-bold text-slate-900 shadow-sm transition";
+            inactiveTab.className = "rounded-md px-4 py-2 text-sm font-semibold text-slate-600 hover:text-slate-900 transition";
+            
+            // Fade-out and reveal image swaps smoothly
+            imgBefore.style.opacity = 0.3;
+            imgAfter.style.opacity = 0.3;
+            
+            setTimeout(() => {
+                imgBefore.src = images[type];
+                imgAfter.src = images[type];
+                imgBefore.style.opacity = 1;
+                imgAfter.style.opacity = 1;
+            }, 200);
+        }
+
+        tabKitchen.addEventListener('click', () => setTab(tabKitchen, tabLiving, 'kitchen'));
+        tabLiving.addEventListener('click', () => setTab(tabLiving, tabKitchen, 'living'));
+
+        // 4. Clean Form Handlers
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Estimate details successfully routed. A cleaning operations representative will email or call you back shortly.');
+            this.reset();
+        });
+
+        // Bootstrap Lucide Dynamic SVGs
+        lucide.createIcons();
+    </script>
+</body>
+</html>
